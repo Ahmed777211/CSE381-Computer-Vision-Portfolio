@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data and large files (datasets are linked in each README, not committed)
+data/
+datasets/
+*.zip
+*.tar.gz
+*.h5
+*.keras
+*.pt
+*.pth
+*.npz
+*.mp4
+*.mov
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.key
