@@ -34,7 +34,7 @@ src = cv2.imread("data/10x1egp_2x1np_3x50pt_touch.jpeg")
 card = find_card(src)
 view, mask, _ = metric_view(src, card)
 coins = find_coins(view, mask)
-VAL = {"1 EGP": 1.0, "50 pt": 0.5, "copper": 0.0}
+VAL = {"1 EGP": 1.0, "50 pt": 0.5, "copper": 1.0}
 s1 = src.copy(); cv2.polylines(s1, [card.astype(np.int32)], True, (0, 200, 255), 6)
 s2 = view.copy()
 for c in coins:

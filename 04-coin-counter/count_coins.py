@@ -2,7 +2,7 @@
 
     python count_coins.py data/6x1egp_3x50pt.jpeg          # one photo
     python count_coins.py data --evaluate                   # whole folder, checked against file names
-    python count_coins.py data --copper-value 0.10          # value of the copper coin in EGP
+    python count_coins.py data --copper-value 1.0           # value of the copper coin in EGP (it is a 1 EGP coin)
 
 File names carry the ground truth for --evaluate, e.g. 4x1egp_2x1np_1x50pt.jpeg
 means 4 x 1 EGP, 2 x copper ("np"), 1 x 50 piastres.
@@ -29,7 +29,7 @@ def truth_from_name(name):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("path", type=Path)
-    ap.add_argument("--copper-value", type=float, default=0.0)
+    ap.add_argument("--copper-value", type=float, default=1.0, help="value of the copper coin in EGP (default 1)")
     ap.add_argument("--out", type=Path, default=Path("results"))
     ap.add_argument("--evaluate", action="store_true")
     args = ap.parse_args()

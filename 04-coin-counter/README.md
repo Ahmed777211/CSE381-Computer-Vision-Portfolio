@@ -1,12 +1,12 @@
 # Egyptian Coin Counter
 
-Drop a handful of Egyptian coins on a sheet of paper, take one photo from above, and get back how many of each coin there are and what they add up to.
+Drop a handful of Egyptian coins on a sheet of paper, take one photo from above, and get back how many of each coin there are and what they add up to. It knows three coins: the bimetallic 1 EGP, the copper-coloured 1 EGP, and the brass 50 piastres.
 
 ![demo](assets/demo.gif)
 
 ## Result
 
-On 13 phone photos with 122 coins (3 to 15 coins per photo, including two photos where coins touch), **every photo came out exactly right: 122/122 coins found and classified correctly.**
+On 13 phone photos with 122 coins (3 to 15 coins per photo, including two photos where coins touch), **every photo came out exactly right: 122/122 coins found and classified correctly, so every total was right too.**
 
 ## How it works
 
@@ -30,11 +30,11 @@ python count_coins.py data --evaluate
 python count_coins.py data/6x1egp_3x50pt.jpeg       # a single photo
 ```
 
-Annotated images are written to `results/`. The copper coin's value is set with `--copper-value`.
+Annotated images are written to `results/`.
 
 ## Data
 
-13 photos I took on plain paper with a 90 × 54 mm card for scale. Each file name is its ground truth: `4x1egp_2x1np_1x50pt.jpeg` means 4 × 1 EGP, 2 × copper, 1 × 50 piastres. Files ending in `_touch` have coins pushed together.
+13 photos I took on plain paper with a 90 × 54 mm card for scale. Each file name is its ground truth: `4x1egp_2x1np_1x50pt.jpeg` means 4 × bimetallic 1 EGP, 2 × copper 1 EGP, 1 × 50 piastres, so 7.50 EGP in total. Files ending in `_touch` have coins pushed together.
 
 ## Limitations
 

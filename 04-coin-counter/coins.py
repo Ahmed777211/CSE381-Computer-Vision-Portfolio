@@ -17,7 +17,7 @@ PX_PER_MM = 8           # resolution of the rectified, metric view
 COINS = {
     "1 EGP": {"diameter": 25.0, "value": 1.00},
     "50 pt": {"diameter": 23.0, "value": 0.50},
-    "copper": {"diameter": 23.0, "value": 0.0},   # set with --copper-value
+    "copper": {"diameter": 23.0, "value": 1.00},  # the copper-coloured 1 EGP coin
 }
 
 
