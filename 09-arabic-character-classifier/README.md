@@ -61,7 +61,7 @@ python read_sheet.py data/my_handwriting.jpeg --expected
 python app.py
 ```
 
-To retrain from scratch, download the [Arabic Handwritten Characters Dataset](https://www.kaggle.com/datasets/mloey1/ahcd1) from Kaggle and put the four CSV files in `data/ahcd/`. Then:
+To retrain from scratch, download the Arabic Handwritten Characters Dataset (AHCD) from Kaggle (search "Arabic Handwritten Characters Dataset") and put the four CSV files in `data/ahcd/`. Then:
 
 ```bash
 python train.py          # kNN, HOG+SVM and the CNN; writes results/ and models/
