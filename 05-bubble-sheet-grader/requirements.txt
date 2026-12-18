@@ -1,0 +1,4 @@
+opencv-python==5.0.0.93
+numpy==2.5.3
+imageio==2.38.1      # only for tools/make_demo_gif.py
+reportlab==5.0.1     # only for tools/make_template_pdf.py
