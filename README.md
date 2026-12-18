@@ -14,7 +14,7 @@ I'm still pushing code, so the status column shows what's ready.
 | 6 | [Court Top-Down View](06-court-topdown-view/) | Turn a photo of a court into a tactical top-down diagram | Line detection, template matching, homography | In progress |
 | 7 | [HDR Fusion for Harsh Light](07-hdr-fusion/) | Recover detail in both bright sun and deep shadow | Exposure bracketing, linearization, tone mapping | In progress |
 | 8 | [Build-Your-Own ISP](08-isp-demo/) | Show each step a camera takes from raw sensor data to a photo | Demosaicing, white balance, gamma, Gradio app | In progress |
-| 9 | [Arabic Character Classifier](09-arabic-character-classifier/) | Recognise handwritten Arabic letters | kNN baseline vs CNN | In progress |
+| 9 | [Arabic Character Classifier](09-arabic-character-classifier/) | Recognise handwritten Arabic letters | kNN / HOG+SVM baselines vs CNN, real-handwriting test | ✅ 97.3% on AHCD, 82% on my handwriting |
 | 10 | [Leaf Disease Classifier](10-leaf-disease-classifier/) | Diagnose crop leaf diseases from a photo | Handcrafted features + kNN vs transfer-learned CNN | In progress |
 
 ## Running a project
