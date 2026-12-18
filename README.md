@@ -6,7 +6,7 @@ I'm still pushing code, so the status column shows what's ready.
 
 | # | Project | The problem | Main techniques | Status |
 |---|---------|-------------|-----------------|--------|
-| 1 | [Document & ID Scanner](01-document-scanner/) | Turn an angled phone photo of a page into a flat, clean scan | Canny, contours, homography, adaptive threshold | In progress |
+| 1 | [Document & ID Scanner](01-document-scanner/) | Turn an angled phone photo of a page into a flat, clean scan | Lab colour + GrabCut segmentation, homography, shadow removal | ✅ 12/12 pages, 0.4 mm mean distortion |
 | 2 | [Ring-Road Lane Detector](02-lane-detector/) | Find lane markings in dashcam video, with logic you can audit line by line | Canny, ROI mask, probabilistic Hough, temporal smoothing | In progress |
 | 3 | [Campus Panorama Stitcher](03-panorama-stitcher/) | Stitch several overlapping photos into one wide image | SIFT, ratio test, RANSAC, blending | In progress |
 | 4 | [Egyptian Coin Counter](04-coin-counter/) | Count coins in one photo and total their value | Homography to metric view, Hough circles, colour features | ✅ 122/122 coins correct |
