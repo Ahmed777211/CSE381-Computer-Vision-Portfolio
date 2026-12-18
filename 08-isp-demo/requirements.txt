@@ -1,0 +1,5 @@
+numpy==2.5.3
+opencv-python==5.0.0.93
+gradio==6.34.0          # app.py
+imageio==2.38.1         # make_figures.py
+rawpy                   # optional: opens real RAW/DNG files
