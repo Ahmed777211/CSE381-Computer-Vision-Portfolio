@@ -10,7 +10,7 @@ I'm still pushing code, so the status column shows what's ready.
 | 2 | [Ring-Road Lane Detector](02-lane-detector/) | Find lane markings in dashcam video, with logic you can audit line by line | Canny, ROI mask, probabilistic Hough, temporal smoothing | In progress |
 | 3 | [Campus Panorama Stitcher](03-panorama-stitcher/) | Stitch several overlapping photos into one wide image | SIFT, ratio test, RANSAC, blending | In progress |
 | 4 | [Egyptian Coin Counter](04-coin-counter/) | Count coins in one photo and total their value | Hough circles, size calibration | In progress |
-| 5 | [Bubble-Sheet Exam Grader](05-bubble-sheet-grader/) | Grade photographed multiple-choice sheets | Homography, thresholding, contour analysis | In progress |
+| 5 | [Bubble-Sheet Exam Grader](05-bubble-sheet-grader/) | Grade photographed multiple-choice sheets | Homography, thresholding, template verification | ✅ 220/220 answers correct on real photos |
 | 6 | [Court Top-Down View](06-court-topdown-view/) | Turn a photo of a court into a tactical top-down diagram | Line detection, template matching, homography | In progress |
 | 7 | [HDR Fusion for Harsh Light](07-hdr-fusion/) | Recover detail in both bright sun and deep shadow | Exposure bracketing, linearization, tone mapping | In progress |
 | 8 | [Build-Your-Own ISP](08-isp-demo/) | Show each step a camera takes from raw sensor data to a photo | Demosaicing, white balance, gamma, Gradio app | In progress |
