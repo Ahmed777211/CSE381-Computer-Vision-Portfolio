@@ -15,7 +15,7 @@ I'm still pushing code, so the status column shows what's ready.
 | 7 | [HDR Fusion for Harsh Light](07-hdr-fusion/) | Recover detail in both bright sun and deep shadow | Exposure bracketing, linearization, tone mapping | In progress |
 | 8 | [Build-Your-Own ISP](08-isp-demo/) | Show each step a camera takes from raw sensor data to a photo | Bilinear vs Malvar demosaicing, white balance, sRGB, Gradio app | ✅ +2.8 dB with Malvar, WB within 0.65° |
 | 9 | [Arabic Character Classifier](09-arabic-character-classifier/) | Recognise handwritten Arabic letters | kNN / HOG+SVM baselines vs CNN, real-handwriting test | ✅ 97.3% on AHCD, 82% on my handwriting |
-| 10 | [Leaf Disease Classifier](10-leaf-disease-classifier/) | Diagnose crop leaf diseases from a photo | Handcrafted features + kNN vs transfer-learned CNN | In progress |
+| 10 | [Leaf Disease Classifier](10-leaf-disease-classifier/) | Diagnose crop leaf diseases from a photo | Colour+LBP features + SVM vs fine-tuned MobileNetV2, leaf-grouped split | ✅ 94.2% on 10 classes |
 
 ## Running a project
 
