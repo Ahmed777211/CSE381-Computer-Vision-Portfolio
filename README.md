@@ -17,6 +17,7 @@ I'm still pushing code, so the status column shows what's ready.
 | 9 | [Arabic Character Classifier](09-arabic-character-classifier/) | Recognise handwritten Arabic letters | kNN / HOG+SVM baselines vs CNN, real-handwriting test | ✅ 97.3% on AHCD, 82% on my handwriting |
 | 10 | [Leaf Disease Classifier](10-leaf-disease-classifier/) | Diagnose crop leaf diseases from a photo | Colour+LBP features + SVM vs fine-tuned MobileNetV2, leaf-grouped split | ✅ 94.2% on 10 classes |
 | 11 | [Medical X-ray Screening](11-medical-xray-screening/) *(extra)* | COVID-19 vs other pneumonia, and checking what the model really looks at | Patient-grouped CV, HOG vs CNN, shortcut tests, occlusion maps | ✅ Best 0.69 bal. acc; shortcuts exposed |
+| 12 | [Dashcam Stabiliser](12-dashcam-stabilizer/) *(extra)* | Remove jolts from phone dashcam video, keep the real driving motion | Lucas–Kanade optical flow, RANSAC similarity, path smoothing | ✅ 92% on a known-answer test, −36% shake on clip 1 |
 
 ## Running a project
 
