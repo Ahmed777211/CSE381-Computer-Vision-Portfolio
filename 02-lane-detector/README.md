@@ -8,13 +8,13 @@ The annotated full-length clips are in [`results/`](results/). In them, solid ye
 
 ## Results
 
-Three clips I filmed in Dubai (about 45 s each, 4,091 frames): two mostly highway, one city streets.
+Three clips I filmed from a car (about 45 s each, 4,091 frames): two mostly highway, one city streets.
 
 **Audit by eye.** In 20 evenly spaced frames per clip, does every boundary drawn as *detected* actually sit on a lane marking?
 
 | Clip | Road | Correct | No lane shown | Wrong |
 |---|---|---|---|---|
-| 1 | Sheikh Zayed Rd, highway | **20/20** | 0 | 0 |
+| 1 | highway | **20/20** | 0 | 0 |
 | 2 | highway → city | **17/20** | 2 (rain on the windscreen, chevron area) | 1 |
 | 3 | city streets, turns | 6/20 | 4 | 10 |
 
