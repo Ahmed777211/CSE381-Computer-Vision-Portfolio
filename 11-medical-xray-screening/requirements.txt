@@ -1,0 +1,6 @@
+tensorflow==2.22.0     # or tensorflow-cpu
+numpy==2.5.3
+opencv-python==5.0.0.93
+scikit-learn==1.9.1
+pandas
+matplotlib==3.11.2

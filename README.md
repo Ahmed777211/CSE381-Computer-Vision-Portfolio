@@ -1,6 +1,6 @@
 # CSE381 Computer Vision Portfolio
 
-Ten computer vision projects I built for CSE381/CSE5635 Computer Vision at MSA University (Fall 2026). They go from classic geometry (homographies, Hough transforms, RANSAC) through camera pipelines to deep learning classifiers. Every project runs on its own, has a README with how to run it, and reports a measured result.
+Computer vision projects I built for CSE381/CSE5635 Computer Vision at MSA University (Fall 2026). They go from classic geometry (homographies, Hough transforms, RANSAC) through camera pipelines to deep learning classifiers. Every project runs on its own, has a README with how to run it, and reports a measured result.
 
 I'm still pushing code, so the status column shows what's ready.
 
@@ -16,6 +16,7 @@ I'm still pushing code, so the status column shows what's ready.
 | 8 | [Build-Your-Own ISP](08-isp-demo/) | Show each step a camera takes from raw sensor data to a photo | Bilinear vs Malvar demosaicing, white balance, sRGB, Gradio app | ✅ +2.8 dB with Malvar, WB within 0.65° |
 | 9 | [Arabic Character Classifier](09-arabic-character-classifier/) | Recognise handwritten Arabic letters | kNN / HOG+SVM baselines vs CNN, real-handwriting test | ✅ 97.3% on AHCD, 82% on my handwriting |
 | 10 | [Leaf Disease Classifier](10-leaf-disease-classifier/) | Diagnose crop leaf diseases from a photo | Colour+LBP features + SVM vs fine-tuned MobileNetV2, leaf-grouped split | ✅ 94.2% on 10 classes |
+| 11 | [Medical X-ray Screening](11-medical-xray-screening/) *(extra)* | COVID-19 vs other pneumonia, and checking what the model really looks at | Patient-grouped CV, HOG vs CNN, shortcut tests, occlusion maps | ✅ Best 0.69 bal. acc; shortcuts exposed |
 
 ## Running a project
 
