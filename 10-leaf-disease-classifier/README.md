@@ -75,6 +75,14 @@ python make_figures.py
 
 The ImageNet weights are the original Keras MobileNetV2 release: `mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_96_no_top.h5` from the `JonathanCMitchell/mobilenet_v2_keras` GitHub releases, saved as `weights/mnv2_96_no_top.h5`.
 
+## Deploy as a Hugging Face Space (the catalog's stretch goal)
+
+`hf_space/` is a complete, ready-to-upload Gradio Space: the app, the model, example leaves and the Space config.
+
+1. On huggingface.co: **New → Space**, SDK **Gradio**, hardware **CPU basic (free)**.
+2. **Files → Add file → Upload files**, then drag in everything inside `hf_space/`, including the `examples` folder and the 22 MB `.keras` model.
+3. Wait for the build (about 3 minutes). The Space then runs publicly at `huggingface.co/spaces/<your-name>/<space-name>`.
+
 ## Limitations
 
 PlantVillage photos are single leaves on a plain background in controlled light. Real field photos (several leaves, soil, sun) are much harder, and published work shows big drops on them. The app crops to the centre square and works best on a leaf photographed the same way.
