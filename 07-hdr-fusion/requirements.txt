@@ -1,0 +1,4 @@
+opencv-python==5.0.0.93
+numpy==2.5.3
+pillow          # EXIF reading
+imageio==2.38.1 # make_figures.py
