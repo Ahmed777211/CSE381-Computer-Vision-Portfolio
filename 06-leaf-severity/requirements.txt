@@ -1,0 +1,4 @@
+opencv-python==5.0.0.93
+numpy==2.5.3
+scikit-learn==1.9.1   # evaluate.py (ROC AUC)
+matplotlib==3.11.2    # evaluate.py (figures)

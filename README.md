@@ -8,10 +8,10 @@ I'm still pushing code, so the status column shows what's ready.
 |---|---------|-------------|-----------------|--------|
 | 1 | [Document & ID Scanner](01-document-scanner/) | Turn an angled phone photo of a page into a flat, clean scan | Lab colour + GrabCut segmentation, homography, shadow removal | ✅ 12/12 pages, 0.4 mm mean distortion |
 | 2 | [Ring-Road Lane Detector](02-lane-detector/) | Find lane markings in dashcam video, with logic you can audit line by line | Auto-calibrated ROI, paint mask, frame stacking, Hough, tracking | ✅ 37/40 audited highway frames correct |
-| 3 | [Campus Panorama Stitcher](03-panorama-stitcher/) | Stitch several overlapping photos into one wide image | SIFT, RANSAC with sanity checks, cylindrical projection, exposure matching | ✅ 2 scenes, 4/4 photos each, ≤2.2 px error |
+| 3 | [Panorama Stitcher](03-panorama-stitcher/) | Stitch several overlapping photos into one wide image | SIFT, RANSAC with sanity checks, cylindrical projection, exposure matching | ✅ 2 scenes, 4/4 photos each, ≤2.2 px error |
 | 4 | [Egyptian Coin Counter](04-coin-counter/) | Count coins in one photo and total their value | Homography to metric view, Hough circles, colour features | ✅ 122/122 coins correct |
 | 5 | [Bubble-Sheet Exam Grader](05-bubble-sheet-grader/) | Grade photographed multiple-choice sheets | Homography, thresholding, template verification | ✅ 220/220 answers correct on real photos |
-| 6 | [Court Top-Down View](06-court-topdown-view/) | Turn a photo of a court into a tactical top-down diagram | Line detection, template matching, homography | In progress |
+| 6 | [Leaf Disease Severity](06-leaf-severity/) | Measure what share of a leaf is damaged, not just which disease | Lab chroma segmentation, hue rules, morphology, known-answer test | ✅ 3.2-point error on known lesions, AUC 0.93 for early blight |
 | 7 | [HDR Fusion for Harsh Light](07-hdr-fusion/) | Recover detail in both bright sun and deep shadow | Homography alignment, measured exposures, linear merge, tone mapping | ✅ 9 stops, 0% clipped |
 | 8 | [Build-Your-Own ISP](08-isp-demo/) | Show each step a camera takes from raw sensor data to a photo | Bilinear vs Malvar demosaicing, white balance, sRGB, Gradio app | ✅ +2.8 dB with Malvar, WB within 0.65° |
 | 9 | [Arabic Character Classifier](09-arabic-character-classifier/) | Recognise handwritten Arabic letters | kNN / HOG+SVM baselines vs CNN, real-handwriting test | ✅ 97.3% on AHCD, 82% on my handwriting |
