@@ -1,6 +1,6 @@
 # Dashcam Video Stabiliser
 
-*Extra project, built on the motion-estimation lab (Lucas–Kanade optical flow).*
+*Built on the motion-estimation lab (Lucas–Kanade optical flow).*
 
 Removes jolts and wobble from phone dashcam footage while keeping the real motion of the drive: forward movement, lane changes and turns. It runs on the same three clips as my [lane detector](../02-lane-detector/).
 

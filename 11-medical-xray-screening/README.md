@@ -1,6 +1,6 @@
 # Medical Imaging Screening: Is the Model Looking at the Lungs?
 
-*Extra project (catalog #18). Not a medical device, and not for diagnosis.*
+*Not a medical device, and not for diagnosis.*
 
 The task: given a frontal chest X-ray of a patient with pneumonia, tell whether it's COVID-19 or another cause. The more important question turned out to be **what the model actually bases its answer on**. On public COVID X-ray collections, models are known to score well for the wrong reasons, and this project measures how much of that happens here.
 
