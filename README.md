@@ -1,8 +1,8 @@
 # CSE381 Computer Vision Portfolio
 
-Computer vision projects I built for CSE381/CSE5635 Computer Vision at MSA University (Fall 2026). They go from classic geometry (homographies, Hough transforms, RANSAC) through camera pipelines to deep learning classifiers. Every project runs on its own, has a README with how to run it, and reports a measured result.
+Computer vision projects I built for CSE381/CSE5635 Computer Vision at MSA University (Fall 2026). They go from classic geometry (homographies, Hough transforms, RANSAC) through camera pipelines to deep learning classifiers.
 
-Every project has its own README with how to run it, measured results, and what went wrong along the way. Projects 1–10 are from the course's capstone catalog; 11 and 12 are extras.
+Every project runs on its own and has a README with how to run it, measured results, and what went wrong along the way. Ten come from the course's capstone project catalog; Leaf Disease Severity (6) and the Dashcam Stabiliser (12) are my own additions.
 
 | # | Project | The problem | Main techniques | Status |
 |---|---------|-------------|-----------------|--------|
